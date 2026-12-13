@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shopify-customer-doctor"
+version = "1.0.0"
+description = "Offline auditor for a Shopify customers CSV export: duplicate emails, marketing consent contradictions, incomplete default addresses, spend and order count contradictions and bad data"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+shopify-customer-doctor = "shopify_customer_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["shopify_customer_doctor"]

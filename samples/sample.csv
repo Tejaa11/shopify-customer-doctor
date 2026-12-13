@@ -1,0 +1,11 @@
+First Name,Last Name,Email,Accepts Email Marketing,Default Address Company,Default Address Address1,Default Address Address2,Default Address City,Default Address Province Code,Default Address Country Code,Default Address Zip,Default Address Phone,Phone,Accepts SMS Marketing,Total Spent,Total Orders,Note,Tax Exempt,Tags
+Jane,Doe,jane@example.com,yes,,1 Main St,,Austin,TX,US,78701,,+15125550100,yes,149.99,3,,no,vip
+Jane,Doe,JANE@example.com,yes,,,,,,,,,+15125550100,no,20.00,1,,no,vip
+Bob,Smith,bob-at-example.com,yes,,,,,,,,,,yes,"$1,200.00",2.00,,maybe,"wholesale,,wholesale"
+Priya,Nair,,yes,,5 Palm Court,,Miami,ZZ,US,3310,,3055550144,yes,0.00,4,,yes,
+Ghost,Record,,subscribed,,,,,,,,,,no,-10.00,-1,,no,
+Alex,Rivera,alex@example.com,no,,9 Oak Ave,,Denver,CO,United States,80202,,call-me-maybe,no,75.00,0,,no,
+Alex,Rivera,alex.rivera@example.com,yes,,9 Oak Ave,,Denver,co,us,80202,,+1 720-555-0180,no,75.00,1,,no,repeat
+Alex,Rivera,arivera@example.com,no,,,,,,,,,7205550180,no,10.00,1,,no,
+,,mystery@example.com,no,,1 Nowhere Lane,,Springfield,Illinois,XX,62701,,+12175550133,no,,,,no,
+lee@example.com,Lee,lee2@example.com,yes,,3 King St,,Toronto,ON,CA,12345,ext 44,+14165550177,no,42.00,1,,no,
